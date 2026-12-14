@@ -1,0 +1,70 @@
+z<html>
+<head>
+<title>
+My Contact Page
+</title>
+    <style>
+        button:disabled{ 
+    background-color: grey;
+    cursor: not-allowed;
+}
+button:enabled{ 
+    background-color: Green;
+    cursor: pointer;
+}
+    </style>
+</head>
+<body>
+ Please contact me for more inquiry in this number.<br /> 0707177160 <br />
+If possible, contact me via this email <br />
+<a href ="https://mail.google.com/mail/?view=cm&fs=1&to=in170003825kisiiuniversity.ac.ke">Email me</a>
+<hr />
+    <form>
+<style>
+input[type="checkbox"]{
+width:15px;
+vertical-align:middle;
+}
+input, textarea{
+font-size:20px;
+}
+input{
+border: 1px solid red;
+width:300px;
+height:35px;
+font-size:20px;
+}
+textarea {
+border:1px solid red;
+height:350px;
+font-size:20px;
+}
+</style>
+<form id="myForm">
+<label for ="fname">Input Your Name:</label><br />
+<input type ="text" id="fname" name="fname" required> <br />
+<label for="lname">Email Address*!</label> <br />
+<input type ="email" id ="lname" name="lname" required> <br />
+<label for ="Message Subject">Message Subject</label> <br />
+<input type ="text" id= "Message Subject" name = "Message Subject" required> <br />
+<label for ="report">Enter Your Message</label> <br />
+<textarea id="report" name="report" rows="6" cols = "40" required></textarea> <br />
+
+<input type="checkbox">E-mail a copy of this message to your own address.&nbsp&nbsp<br />
+
+<button type="submit" id="sendbtn" disabled>send</button>
+    </form>
+    <script>
+const form = document.querySelector("Form");
+const sendbtn = document.getElementById("sendbtn");
+function validateForm() { 
+    sendbtn.disabled = !
+        form.checkValidity();
+}
+form.addEventListener("input", validateForm);
+form.addEventListener("change", validateForm);
+validateForm();
+    </script>
+</body>
+</html>
+
